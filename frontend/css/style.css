@@ -1,0 +1,597 @@
+/* =====================================================
+   GOOGLE FONTS & GLOBAL STYLES
+   ===================================================== */
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --gold: #D4AF37;
+    --gold-hover: #B5952F;
+    --gold-light: rgba(212, 175, 55, 0.1);
+    --text-dark: #1A1A1A;
+}
+
+body {
+    background: #f8f9fa;
+    color: var(--text-dark);
+}
+
+/* =====================================================
+   GOLD THEME COLORS
+   ===================================================== */
+.text-gold {
+    color: var(--gold) !important;
+}
+
+.bg-gold {
+    background-color: var(--gold) !important;
+}
+
+.btn-gold {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-hover);
+    border-color: var(--gold-hover);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.btn-outline-gold {
+    background-color: transparent;
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+/* =====================================================
+   SIDEBAR NAVIGATION
+   ===================================================== */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+    z-index: 999;
+}
+
+.profile-section {
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.profile-section:hover {
+    background: var(--gold-light);
+}
+
+.avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-hover) 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.nav-item-custom {
+    padding: 12px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+}
+
+.nav-item-custom:hover {
+    background: var(--gold-light);
+    color: var(--gold);
+    transform: translateX(5px);
+}
+
+.nav-item-custom.active {
+    background: var(--gold);
+    color: white;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.nav-section-title {
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding: 0 15px;
+}
+
+/* =====================================================
+   MAIN CONTENT AREA
+   ===================================================== */
+.main-content {
+    margin-left: 260px;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+.header h2 {
+    font-size: 24px;
+}
+
+/* =====================================================
+   DASHBOARD CARDS
+   ===================================================== */
+.stat-card {
+    background: white;
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+    border-left: 4px solid var(--gold);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+}
+
+.stat-card h6 {
+    color: #6c757d;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.stat-card .stat-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.stat-card.alert {
+    border-left-color: #dc3545;
+}
+
+.stat-card.alert .stat-value {
+    color: #dc3545;
+}
+
+/* Mini Stat Cards */
+.stat-card-mini {
+    background: white;
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.stat-card-mini:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(212, 175, 55, 0.1);
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 0 auto 15px;
+}
+
+/* =====================================================
+   TABLES
+   ===================================================== */
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.table thead {
+    background: var(--gold);
+    color: white;
+}
+
+.table thead th {
+    font-weight: 600;
+    border: none;
+    padding: 15px;
+}
+
+.table tbody tr {
+    transition: all 0.3s;
+}
+
+.table tbody tr:hover {
+    background: var(--gold-light);
+}
+
+.table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+/* Highlight Admin column in table */
+.table-active {
+    background-color: rgba(212, 175, 55, 0.1) !important;
+}
+
+.bg-warning.bg-opacity-25 {
+    background-color: rgba(212, 175, 55, 0.25) !important;
+}
+
+.bg-warning.bg-opacity-10 {
+    background-color: rgba(212, 175, 55, 0.1) !important;
+}
+
+/* =====================================================
+   FORMS
+   ===================================================== */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+/* =====================================================
+   BADGES
+   ===================================================== */
+.badge-stock {
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.badge-in-stock {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-low-stock {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-out-of-stock {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Role Badges */
+.badge-role {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-super_manager {
+    background: linear-gradient(135deg, #D4AF37 0%, #B5952F 100%);
+    color: white;
+}
+
+.badge-admin {
+    background: linear-gradient(135deg, #6f42c1 0%, #8e6dd6 100%);
+    color: white;
+}
+
+.badge-manager {
+    background: linear-gradient(135deg, #17a2b8 0%, #20c9e0 100%);
+    color: white;
+}
+
+.badge-staff {
+    background: linear-gradient(135deg, #6c757d 0%, #8a9199 100%);
+    color: white;
+}
+
+/* =====================================================
+   ROLE PERMISSION CARDS
+   ===================================================== */
+.role-permission-card {
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--gold);
+    background: #f8f9fa;
+}
+
+.role-permission-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.role-permission-card ul li {
+    font-size: 14px;
+    padding: 4px 0;
+}
+
+/* =====================================================
+   LOADING STATES & ENHANCEMENTS
+   ===================================================== */
+
+/* Linear Loading Bar */
+.linear-loader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, #D4AF37, #F1C40F, #D4AF37);
+    z-index: 100;
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+    display: none;
+}
+
+.linear-loader.active {
+    display: block;
+    animation: slideLoading 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes slideLoading {
+    0% { width: 0%; left: 0; opacity: 1; }
+    50% { width: 70%; left: 30%; opacity: 1; }
+    100% { width: 0%; left: 100%; opacity: 0; }
+}
+
+/* Profile Loading State */
+.profile-section.loading {
+    opacity: 0.6;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.profile-section.loading .avatar {
+    animation: pulseGold 1.5s infinite;
+}
+
+@keyframes pulseGold {
+    0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+/* Button Loading State */
+.btn-loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 50%;
+    left: 50%;
+    margin-left: -8px;
+    margin-top: -8px;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: buttonSpinner 0.6s linear infinite;
+}
+
+.btn-loading span,
+.btn-loading i {
+    visibility: hidden;
+}
+
+@keyframes buttonSpinner {
+    to { transform: rotate(360deg); }
+}
+
+/* Modal Loading Overlay */
+.modal-loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    border-radius: 8px;
+}
+
+.modal-loading-overlay.active {
+    display: flex;
+}
+
+.modal-spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(212, 175, 55, 0.2);
+    border-top-color: var(--gold);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* =====================================================
+   MOBILE MENU & RESPONSIVE DESIGN
+   ===================================================== */
+
+/* Mobile Menu Toggle */
+.mobile-menu-toggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    background: var(--gold);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+    display: none;
+}
+
+.mobile-menu-toggle:hover {
+    background: var(--gold-hover);
+}
+
+/* Sidebar Overlay */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+}
+
+.sidebar-overlay.show {
+    display: block;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 991px) {
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 999;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 80px 15px 15px;
+    }
+
+    .header h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .stat-card .stat-value {
+        font-size: 24px;
+    }
+
+    .stat-card-mini h6 {
+        font-size: 12px;
+    }
+
+    .stat-card-mini h3 {
+        font-size: 20px;
+    }
+
+    .table-responsive {
+        font-size: 14px;
+    }
+
+    .table th,
+    .table td {
+        padding: 10px 8px;
+    }
+}
+
+/* =====================================================
+   ANIMATIONS
+   ===================================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* =====================================================
+   EMPTY STATES
+   ===================================================== */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6c757d;
+}
+
+.empty-state i {
+    font-size: 80px;
+    color: #dee2e6;
+    margin-bottom: 20px;
+}
+
+.empty-state h4 {
+    color: #495057;
+    margin-bottom: 10px;
+}
+
+/* =====================================================
+   CUSTOM SCROLLBAR
+   ===================================================== */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gold);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gold-hover);
+}
